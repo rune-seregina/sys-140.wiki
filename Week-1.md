@@ -14,12 +14,12 @@ ex: to fit 32, break here XXXX XXXX XXXX XXXX XXXX XXXX XXX / X XXXX [32, 16, 8,
 0-9, A-F (A=10, F=15) --> 16-base <br></br>
 
 ###Memory
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/6d07580a-f4e8-445d-8180-e9755e629a95)
 
-
-Internal <br></br>
+**Internal** <br></br>
 Bytes - Register: smallest, fastest memory <br></br>
 MB - Cache Memory <br></br>
-External <br></br>
+**External** <br></br>
 64 GB - RAM <br></br>
 14 TB - Hard Disk <br></br>
 
