@@ -7,7 +7,7 @@ IPv4 - XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX : known as a /25 network <br></br
 XXXX XXXX - max number is 255 for each portion <br></br>
 
 [XXXX XXXX XXXX XXXX XXXX XXXX] / XXXX XXXX : known as a /24 network <br></br>
-[XXXX XXXX XXXX XXXX XXXX XXX] / X XXXX XXXX : known as a /23 network : max 257 computers, always doubles <br></br>
+[XXXX XXXX XXXX XXXX XXXX XXX] / X XXXX XXXX : known as a /23 network : max 510 computers, always doubles <br></br>
 ex: to fit 32, break here XXXX XXXX XXXX XXXX XXXX XXXX XXX / X XXXX [32, 16, 8, 4, 2, 1]
 
 ### Hexadecimal
