@@ -4,7 +4,7 @@ Could not download Windows or Linux VMs due to slow download times and failed do
      No access to CYBER-SHARE
 
 
-No further issues after the workstation was fixed: all VMs were able to run as normal
+No further issues after the workstation was fixed: instructions were clear and all VMs were able to run as normal
 
 Workstation: <br></br>
 IRELAND017-17
