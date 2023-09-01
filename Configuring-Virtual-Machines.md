@@ -1,4 +1,3 @@
-# Configuring Virtual Machines
 ### Initial Tech Issues
 Could not download Windows or Linux VMs due to slow download times and failed downloads <br></br>
      Workstation not connected to the ethernet <br></br>
