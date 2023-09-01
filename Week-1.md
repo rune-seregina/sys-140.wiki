@@ -22,7 +22,3 @@ MB - Cache Memory <br></br>
 **External** <br></br>
 64 GB - RAM <br></br>
 14 TB - Hard Disk <br></br>
-
-### *Tech Issues
-Could not download Windows on Linux VMS due to slow download times, not connected to the ethernet, no access to cyber.share
-
