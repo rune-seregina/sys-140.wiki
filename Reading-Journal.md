@@ -33,11 +33,11 @@ _motherboard (main) memory (second fastest)_ <br></br>
 _hard drive (slowest)_ <br></br>
 * CPU throttling slows down the processor to prevent overheating
 * multi-core processors combine multiple CPUs into a single unit, and have their own memory controller built in <br></br>
-* CPU cooling is critical; ways to cool down CPU include:
-_heat sink: metal attached to processor or motherboard to allow heat to be transferred to and blown away_
-_fan_
-_thermal paste/pad: applied to processor or motherboard below heat sink for uniform heat dispersion_
-_liquid cooling: creates a circuit of liquid where the heat is transferred and released_
+* CPU cooling is critical; ways to cool down CPU include:<br></br>
+_heat sink: metal attached to processor or motherboard to allow heat to be transferred to and blown away_<br></br>
+_fan_<br></br>
+_thermal paste/pad: applied to processor or motherboard below heat sink for uniform heat dispersion_<br></br>
+_liquid cooling: creates a circuit of liquid where the heat is transferred and released_<br></br>
 * sizes of motherboards are known as form factors: ATX, micro-ATX, mini-ATX, nano-ATX, pico-ATX
 
 ### **Figures:**
