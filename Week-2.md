@@ -20,5 +20,15 @@ add compliment to another binary number instead of subtracting the original
 shifting 1 value = multiplying by 2
 
 ### Computer memory representation <br></br>
-_*operating system is only binary_
+_*operating system is only binary_ <br></br>
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/dca4b535-8a4f-4ea6-8504-de4d9aec6f19)
+
+## 09/07/23
+
+### Operating systems <br></br>
+#### File systems- manage how things are being written and read on the memory <br></br>
+- read : move things from bigger memory > small memory > smaller memory > reads faster <br></br>
+- write : involves searching for space to store data : can chop up and randomly write into empty spaces <br></br>
+- delete : nothing is deleted until overwritten : if data is not written over it it can be recovered <br></br>
+orphan file- file still living in the disk but there is no record of it <br></br>
+data/file carving: operation of searching through the disk to recover orphan files
