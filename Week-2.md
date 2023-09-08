@@ -32,3 +32,5 @@ _*operating system is only binary_ <br></br>
 - delete : nothing is deleted until overwritten : if data is not written over it it can be recovered <br></br>
 orphan file- file still living in the disk but there is no record of it <br></br>
 data/file carving: operation of searching through the disk to recover orphan files
+
+<img src="https://media.discordapp.net/attachments/568631245911621662/1149512935492825108/PXL_20230907_171726703.jpg?width=800&height=600">
