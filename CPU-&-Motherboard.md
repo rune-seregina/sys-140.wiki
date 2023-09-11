@@ -1,0 +1,42 @@
+## Part 1: Examining the Processor on current desktop  <br></br>
+### What is the clock speed of the processor?  <br></br>
+Clock speed: 1.11 GHz <br></br>
+### What are the cache sizes and what caches are on this CPU? <br></br>
+L1 cache: 384 KB <br></br>
+L2 cache: 1.5 MB <br></br>
+L3 cache: 12.0 MB <br></br>
+### What is the maximum amount of RAM that this processor can address? <br></br>
+64 GB<br></br> 
+## Part 2: CPU Utilization Experiment <br></br>
+### List the percentage of utilization at each as well as the speed in hashes per second.<br></br>
+1 thread,  25.0 CPU%,  132 H/s <br></br>
+2 thread, 44.3 CPU% , 249 H/s <br></br>
+3 thread, 64.5 CPU%, 342 H/s <br></br>
+4 thread, 86.2 CPU%, 406 H/s <br></br>
+5 thread, 94.1 CPU%, 416 H/s <br></br>
+6 thread 98.0 CPU% 438 H/s <br></br>
+### How many threads did it take before you reached 100% CPU Utilization? <br></br>
+It took 6 threads to reach 100% CPU utilization. <br></br>
+### Increase the number of threads past 100% utilization. Does the speed increase? Speculate about why this might be. <br></br>
+No, the speed does not increase. The CPU can only work to it's maximum capacity and not more, so it just works to it's highest speed and the speed cannot increase past it's limit.
+### Now, do this same experiment while watching YouTube. <br></br>
+1 thread,  29.9 CPU%,  127 H/s <br></br>
+2 thread, 53.3 CPU% , 246 H/s <br></br>
+3 thread, 73.3 CPU%, 333 H/s <br></br>
+4 thread, 87.3 CPU%, 386 H/s <br></br>
+5 thread, 98.3 CPU%, 413 H/s <br></br>
+### Did the YouTube video impact the CPU utilization? By how much? <br></br>
+The CPU percent when the YouTube video was playing was 5.72% higher on average than without the YouTube video playing, when the number of threads stayed the same. It took one less thread for the CPU to reach 100% when the YouTube video was playing. <br></br>
+## Part 3: Research Question <br></br>
+### Pick any smartphone or game console, or device you know has a CPU and research its specs online. <br></br>
+What is the device: Google Pixel 6 <br></br>
+Clock Speed: Google Tensor G1; 2.8 Ghz <br></br>
+Cores: Octa-core (2x2.8 GHz Cortex-X1 & 2x2.25 GHz Cortex-A76 & 4x1.8 GHz Cortex-A55) <br></br>
+Cache: does not have a cache partition, 128GB 8GB RAM, 256GB 8GB RAM, UFS 3.1 <br></br>
+
+Sources: https://support.google.com/pixelphone/answer/7158570?hl=en#zippy=%2Cpixel , https://www.phonearena.com/news/Googles-Tensor-explained-Core-Pixel-features-amplified_id134064#:~:text=The%20Google%20Tensor%20is%20an,running%20at%201.8GHz%20max , https://en.wikipedia.org/wiki/Pixel_6 <br></br>
+### Which specifications seem to differ the most from desktop CPUs we have looked at? Do they seem almost the same or very different? <br></br>
+The clock speed seems to be a lot higher, but the Pixel 6 doesn't have any cache. The desktop CPU has 6 cores while the Pixel 6 has 8. The cache situation probably means that the two run their processes differently. <br></br>
+## Part 4: CPU Utilization Experiment <br></br>
+### How might the Celeron CPU be preferable to a Xeon when used in a tablet? Use one specific example of a specification and explain why it makes the Celeron better when used for a tablet computer. <br></br>
+
