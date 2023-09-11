@@ -39,4 +39,8 @@ Sources: https://support.google.com/pixelphone/answer/7158570?hl=en#zippy=%2Cpix
 The clock speed seems to be a lot higher, but the Pixel 6 doesn't have any cache. The desktop CPU has 6 cores while the Pixel 6 has 8. The cache situation probably means that the two run their processes differently. <br></br>
 ## Part 4: CPU Utilization Experiment <br></br>
 ### How might the Celeron CPU be preferable to a Xeon when used in a tablet? Use one specific example of a specification and explain why it makes the Celeron better when used for a tablet computer. <br></br>
+While the Xeon CPU has more cores, the Celeron CPU has performance-cores and efficient-cores so that the tablet will run smoothly. Also, the Xeon CPU has 60 MB cache while the Celeron CPU has 8 MB cache which is more appropriate for a tablet to run without overheating.  <br></br>
+### The Xeon CPU is more powerful which is why it's used for servers. Choose two specifications that indicate that the Xeon has more resources available to it by comparing Xeon vs. the Celeron features: <br></br>
+1. The Xeon has 24 cores while the Celeron has 5 cores. <br></br>
+2. The Xeon has a maximum memory size of 4TB while the Celeron has a maximum memory size of 64 GB.
 
