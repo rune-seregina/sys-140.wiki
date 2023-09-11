@@ -19,7 +19,7 @@
 **virtualization-** having one or more VMs on one computer. allows multiple operating systems ?<br></br>
 **AGP (accelerated graphics point)-** bus interface for graphics adaptors?<br></br>
 **PCIe-** point-to-point serial bus used for motherboard adapters ????<br></br>
-**chipset-** the principal chips on the motherboard that work with the processor
+**chipset-** the principal chips on the motherboard that work with the processor <br></br>
 ***
 
 ### **Bullet-notes:**<br></br>
@@ -44,3 +44,11 @@ _liquid cooling: creates a circuit of liquid where the heat is transferred and r
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/5f4c3847-b7e0-43f6-917e-6f1b6a6acd1b)
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/4d38303a-1dcf-484c-a86d-5105433cec8b)
 
+***
+***
+# Memory <br></br>
+### **Definitions:** <br></br>
+**RAM (random access memory)-** found on adaptors, can be changed,
+
+***<br></br>
+### **Bullet-notes:**<br></br>
