@@ -5,6 +5,8 @@ Clock speed: 1.11 GHz <br></br>
 L1 cache: 384 KB <br></br>
 L2 cache: 1.5 MB <br></br>
 L3 cache: 12.0 MB <br></br>
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/422c2553-e895-4e55-a158-e0f2d02bfc5e)
+
 ### What is the maximum amount of RAM that this processor can address? <br></br>
 64 GB<br></br> 
 ## Part 2: CPU Utilization Experiment <br></br>
@@ -14,7 +16,9 @@ L3 cache: 12.0 MB <br></br>
 3 thread, 64.5 CPU%, 342 H/s <br></br>
 4 thread, 86.2 CPU%, 406 H/s <br></br>
 5 thread, 94.1 CPU%, 416 H/s <br></br>
-6 thread 98.0 CPU% 438 H/s <br></br>
+6 thread, 96.8 CPU%, 438 H/s <br></br>
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/0ce37d11-b46b-4644-98f2-3f1a485f26e3)
+
 ### How many threads did it take before you reached 100% CPU Utilization? <br></br>
 It took 6 threads to reach 100% CPU utilization. <br></br>
 ### Increase the number of threads past 100% utilization. Does the speed increase? Speculate about why this might be. <br></br>
@@ -24,7 +28,9 @@ No, the speed does not increase. The CPU can only work to it's maximum capacity 
 2 thread, 53.3 CPU% , 246 H/s <br></br>
 3 thread, 73.3 CPU%, 333 H/s <br></br>
 4 thread, 87.3 CPU%, 386 H/s <br></br>
-5 thread, 98.3 CPU%, 413 H/s <br></br>
+5 thread, 98.9 CPU%, 413 H/s <br></br>
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/8ca3ed8a-5834-4f27-b53e-e3ccfbc8740e)
+
 ### Did the YouTube video impact the CPU utilization? By how much? <br></br>
 The CPU percent when the YouTube video was playing was 5.72% higher on average than without the YouTube video playing, when the number of threads stayed the same. It took one less thread for the CPU to reach 100% when the YouTube video was playing. <br></br>
 ## Part 3: Research Question <br></br>
