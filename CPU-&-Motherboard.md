@@ -40,7 +40,7 @@ Clock Speed: Google Tensor G1; 2.8 Ghz <br></br>
 Cores: Octa-core (2x2.8 GHz Cortex-X1 & 2x2.25 GHz Cortex-A76 & 4x1.8 GHz Cortex-A55) <br></br>
 Cache: 8 MB system cache and 4 MB CPU L3 cache
 
-Sources: https://support.google.com/pixelphone/answer/7158570?hl=en#zippy=%2Cpixel , https://www.phonearena.com/news/Googles-Tensor-explained-Core-Pixel-features-amplified_id134064#:~:text=The%20Google%20Tensor%20is%20an,running%20at%201.8GHz%20max , https://en.wikipedia.org/wiki/Pixel_6 <br></br>
+Sources: https://support.google.com/pixelphone/answer/7158570?hl=en#zippy=%2Cpixel , https://www.phonearena.com/news/Googles-Tensor-explained-Core-Pixel-features-amplified_id134064#:~:text=The%20Google%20Tensor%20is%20an,running%20at%201.8GHz%20max , https://en.wikipedia.org/wiki/Pixel_6 , https://www.notebookcheck.net/Google-Tensor-SoC-in-Pixel-6-series-features-two-Cortex-X1-cores-and-20-core-GPU-along-with-4-MB-L3-cache-built-not-to-win-benchmarks-but-to-deliver-experiences.574028.0.html <br></br>
 ### Which specifications seem to differ the most from desktop CPUs we have looked at? Do they seem almost the same or very different? <br></br>
 The clock speed seems to be a lot higher, but the Pixel 6 has less cache. The desktop CPU has 6 cores while the Pixel 6 has 8. The cache situation probably means that the two run their processes differently. <br></br>
 ## Part 4: CPU Utilization Experiment <br></br>
