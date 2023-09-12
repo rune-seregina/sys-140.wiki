@@ -38,11 +38,11 @@ The CPU percent when the YouTube video was playing was 5.72% higher on average t
 What is the device: Google Pixel 6 <br></br>
 Clock Speed: Google Tensor G1; 2.8 Ghz <br></br>
 Cores: Octa-core (2x2.8 GHz Cortex-X1 & 2x2.25 GHz Cortex-A76 & 4x1.8 GHz Cortex-A55) <br></br>
-Cache: does not have a cache partition, 128GB 8GB RAM, 256GB 8GB RAM, UFS 3.1 <br></br>
+Cache: 8 MB system cache and 4 MB CPU L3 cache
 
 Sources: https://support.google.com/pixelphone/answer/7158570?hl=en#zippy=%2Cpixel , https://www.phonearena.com/news/Googles-Tensor-explained-Core-Pixel-features-amplified_id134064#:~:text=The%20Google%20Tensor%20is%20an,running%20at%201.8GHz%20max , https://en.wikipedia.org/wiki/Pixel_6 <br></br>
 ### Which specifications seem to differ the most from desktop CPUs we have looked at? Do they seem almost the same or very different? <br></br>
-The clock speed seems to be a lot higher, but the Pixel 6 doesn't have any cache. The desktop CPU has 6 cores while the Pixel 6 has 8. The cache situation probably means that the two run their processes differently. <br></br>
+The clock speed seems to be a lot higher, but the Pixel 6 has less cache. The desktop CPU has 6 cores while the Pixel 6 has 8. The cache situation probably means that the two run their processes differently. <br></br>
 ## Part 4: CPU Utilization Experiment <br></br>
 ### How might the Celeron CPU be preferable to a Xeon when used in a tablet? Use one specific example of a specification and explain why it makes the Celeron better when used for a tablet computer. <br></br>
 While the Xeon CPU has more cores, the Celeron CPU has performance-cores and efficient-cores so that the tablet will run smoothly. Also, the Xeon CPU has 60 MB cache while the Celeron CPU has 8 MB cache which is more appropriate for a tablet to run without overheating.  <br></br>
