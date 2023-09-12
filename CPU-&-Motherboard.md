@@ -51,5 +51,6 @@ While the Xeon CPU has more cores, the Celeron CPU has performance-cores and eff
 2. The Xeon has a maximum memory size of 4TB while the Celeron has a maximum memory size of 64 GB.
 
 # Lab Journal
-**Summary:** In this lab, I learned
+**Summary:** In this lab, I learned about threads and CPUs, and experimented with a CPU stress test to determine how many threads would create 100% CPU utilization. A second part of the experiment involved running the CPU stress test alongside watching YouTube to calculate how much CPU % YouTube takes to run. Then, I did some independent research to gain insight on different types of processors for different machines. 
+
 **Reflection:**
