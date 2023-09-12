@@ -5,6 +5,8 @@
 * frequency: how many signals to send per unit time
 * more frequency = more communications = more information per unit time
 * too high frequency = overheating
+* hashes: calculations that require the processor to do work
+* threads: performed simultaneously by the processor; number of simultaneous operations. more threads = higher speed but higher load on CPU
 
 ## Inside a CPU <br></br>
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/0e47f9fe-d153-42f6-8ab5-6eeeffbd57ed) <br></br>
