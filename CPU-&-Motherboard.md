@@ -50,3 +50,6 @@ While the Xeon CPU has more cores, the Celeron CPU has performance-cores and eff
 1. The Xeon has 24 cores while the Celeron has 5 cores. <br></br>
 2. The Xeon has a maximum memory size of 4TB while the Celeron has a maximum memory size of 64 GB.
 
+# Lab Journal
+**Summary:** In this lab, I learned
+**Reflection:**
