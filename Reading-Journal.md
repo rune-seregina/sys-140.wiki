@@ -49,9 +49,21 @@ _liquid cooling: creates a circuit of liquid where the heat is transferred and r
 # Memory <br></br>
 ### **Definitions:** <br></br>
 **RAM (random access memory)-** found on adaptors, can be changed, data goes away when power is removed, holds actively running applications, found on motherboards, stores part of OS<br></br>
-1. Dynamic RAM (DRAM): less expensive, slower, data must be refreshed, most memory on motherboard is DRAM <br></br>
-2. Static RAM (SRAM)/ cache memory: holds most frequently used data for the CPU, a small amount can be found in the processor <br></br>
+1. **Dynamic RAM (DRAM):** less expensive, slower, data must be refreshed, most memory on motherboard is DRAM <br></br>
+2. **Static RAM (SRAM)/ cache memory:** holds most frequently used data for the CPU, a small amount can be found in the processor <br></br>
 **ROM (read-only memory)-** found on adaptors, cannot be changed, data stays when power is removed <br></br>
+**parity-** a way of checking data accuracy, can detect 1 bit of error within data <br></br>
+**ECC (error correcting code)-** verifies data through a mathematical algorithm, can detect up to 4 bits of error <br></br> 
+**CL ([column address strobe] latency)-** the amount of clock signals that pass before the processor moves onto the next memory storage unit within the RAM <br></br>
+
 
 ***<br></br>
 ### **Bullet-notes:**<br></br>
+* synchronous DRAM performs fast memory access and syncs up with the CPU clock signal to speed up memory access <br></br>
+* using DDR (double data rate), data is transmitted on both sides of the clock signal
+* each motherboard has a maximum amount of memory it can support
+* dual-channel memory increases performance by created two paths simultaneously (triple/quad channeling also exists)
+* installing over 4GB memory on a 32-bit system will result in, the data over 4GB will not be recognized
+* also, buying memory faster than the motherboard does no good
+* within the RAM, the CAS and RAS determine the cell that data is stored
+* a lower CL means faster memory
