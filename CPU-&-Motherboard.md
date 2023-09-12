@@ -53,4 +53,4 @@ While the Xeon CPU has more cores, the Celeron CPU has performance-cores and eff
 # Lab Journal
 **Summary:** In this lab, I learned about threads and CPUs, and experimented with a CPU stress test to determine how many threads would create 100% CPU utilization. A second part of the experiment involved running the CPU stress test alongside watching YouTube to calculate how much CPU % YouTube takes to run. Then, I did some independent research to gain insight on different types of processors for different machines. 
 
-**Reflection:**
+**Reflection:** This lab provided helpful insight to the lecture's content and terminology. The only slightly confusing part was the fluctuating CPU % when looking at task manager, because I wasn't sure which number I should use in my lab.
