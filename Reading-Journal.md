@@ -51,13 +51,17 @@ _liquid cooling: creates a circuit of liquid where the heat is transferred and r
 **RAM (random access memory)-** found on adaptors, can be changed, data goes away when power is removed, holds actively running applications, found on motherboards, stores part of OS<br></br>
 1. **Dynamic RAM (DRAM):** less expensive, slower, data must be refreshed, most memory on motherboard is DRAM <br></br>
 2. **Static RAM (SRAM)/ cache memory:** holds most frequently used data for the CPU, a small amount can be found in the processor <br></br>
+
 **ROM (read-only memory)-** found on adaptors, cannot be changed, data stays when power is removed <br></br>
 **parity-** a way of checking data accuracy, can detect 1 bit of error within data <br></br>
 **ECC (error correcting code)-** verifies data through a mathematical algorithm, can detect up to 4 bits of error <br></br> 
-**CL ([column address strobe] latency)-** the amount of clock signals that pass before the processor moves onto the next memory storage unit within the RAM <br></br>
+**CL ([column address strobe] latency)-** the amount of clock signals that pass before the processor moves onto the next memory storage unit within the RAM <br></br> 
+**virtual memory-** using hard drive space like RAM, since amount of hard drive space is dynamic <br></br>
+**swap file / page file -** a piece of hard drive space used by applications like RAM
+**flash memory-** a type of memory that stays even when computer is powered off
 
+*** 
 
-***<br></br>
 ### **Bullet-notes:**<br></br>
 * synchronous DRAM performs fast memory access and syncs up with the CPU clock signal to speed up memory access <br></br>
 * using DDR (double data rate), data is transmitted on both sides of the clock signal
@@ -67,3 +71,8 @@ _liquid cooling: creates a circuit of liquid where the heat is transferred and r
 * also, buying memory faster than the motherboard does no good
 * within the RAM, the CAS and RAS determine the cell that data is stored
 * a lower CL means faster memory
+* USB drives can hold up to 256GB
+
+### **Figures:**
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/b1646c47-fd0b-40f0-872a-afc8ba6a8f33)
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/e9848b9f-67a4-4c09-9cf2-d4cbf85eb8dd)
