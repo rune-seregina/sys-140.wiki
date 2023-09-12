@@ -48,7 +48,10 @@ _liquid cooling: creates a circuit of liquid where the heat is transferred and r
 ***
 # Memory <br></br>
 ### **Definitions:** <br></br>
-**RAM (random access memory)-** found on adaptors, can be changed,
+**RAM (random access memory)-** found on adaptors, can be changed, data goes away when power is removed, holds actively running applications, found on motherboards, stores part of OS<br></br>
+1. Dynamic RAM (DRAM): less expensive, slower, data must be refreshed, most memory on motherboard is DRAM
+2. Static RAM (SRAM)/ cache memory:
+**ROM (read-only memory)-** found on adaptors, cannot be changed, data stays when power is removed
 
 ***<br></br>
 ### **Bullet-notes:**<br></br>
