@@ -31,7 +31,7 @@ b. <br></br>
 ![unnamed](https://github.com/rune-seregina/sys-140/assets/143445394/9c674ab7-dda7-4a8c-836c-2c1f5fbb0c92)
 
 ***
-
+# Lab Journal <br></br>
 **Summary:** The purpose of this lab was to use a CPU simulator to observe how the processor moves and performs operations with data. This involved the manual input of processes and instructions. I got to see how the CPU performs the move, add, and comparison operations using values and data stored in registers. I also observed how even simple memory operations can involve multiple steps and more energy.
 
 **Reflection:** I found this simulator a helpful tool in understanding the different parts of CPUs through a hands-on approach as I have only seen images of how it may look in the past. The lab instructions were easy to follow, except I found the instruction about changing the values of R04 and R05 a bit confusing as I think it should clarify that they should be set to two different values. Otherwise, all the additional comments within the instruction helped me follow what exactly I was simulating within the lab.
