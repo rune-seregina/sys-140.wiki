@@ -76,3 +76,41 @@ _liquid cooling: creates a circuit of liquid where the heat is transferred and r
 ### **Figures:**
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/b1646c47-fd0b-40f0-872a-afc8ba6a8f33)
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/e9848b9f-67a4-4c09-9cf2-d4cbf85eb8dd)
+
+
+***
+***
+# Storage <br></br>
+### **Definitions:** <br></br>
+**SSD (solid state drive)-** storage devices that hold DRAM or nonvolitile flash memory (no moving parts)<br></br>
+**NAND flash memory-** a technique of SSD where memory is retained even when the device is powered off<br></br>
+**IDE/ATA(integrated drive electronics/AT attachment)-** an interface that supports internal device storage (mostly for in-home computers)
+**SCSI (small computer system interface-** a version of IDE commonly found in network servers
+**SATA (Serial ATA)-** a point-to-point bus where each device has one connection back to the controller, bits are sent one by one
+**PATA-* a 40-pin bus that connects a hard drive to an adapter or the motherboard to transmit 16-bits of data at a time (2-3 connectors)
+**partitioning-** allows a drive letter to be assigned to one or more parts of a hard drive to allow the drive to accept data from the OS <br></br>
+**logical drives-** a division of an extended partition that is assigned a letter <br></br>
+**system partition-** holds hardware specific files needed to load the operating system <br></br>
+**boot partition-** contains the operating system <br></br>
+**file system-** determines how data is stored on a drive <br></br>
+**RAID drives (Redundant array of independent disks)-** allows reading and writing from multiple hard drives for more storage, better performance,  and fault tolerance <br></br>
+**disk cache-** a portion of RAM set aside to speed up hard drive operations
+
+***
+
+### **Bullet-notes:**<br></br>
+* data is often stored in  <br></br>
+-optical media, flash media, and magnetic media (hard drives), <br></br>
+-data storage servers <br></br>
+-the cloud <br></br>
+* hard drives store more data than flash drives, come in different sizes, and mounted inside the computer case or externally 
+* traditional magnetic hard drives have platters (metal surfaces that hold data on both sides, read/write heads floating without touching the plate's surface, and motors to turn the platters and heads)<br></br>
+* benefits of partitioning: <br></br>
+-having different subunits of the hard drive (C:, D:) <br></br>
+-organizing the hard drive to separate and support multiple operating systems <br></br>
+-applications, and data, providing data security by allowing ease of backup and protection of data partitions <br></br>
+-using the hard drive to the fullest capacity <br></br>
+* fault tolerance is the ability to function after hardware or software fails
+
+### **Figures**  <br></br>
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/3d3c6592-cc59-44fa-a0d9-7e3959c930d8)
