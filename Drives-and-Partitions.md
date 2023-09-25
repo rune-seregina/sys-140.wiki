@@ -39,3 +39,9 @@ Stage 1 is examining basic file system structure. Stage 2 is examining file name
 **Summary:** In this lab, explored the drives on my Windows 10 VM, including the partitions on the drives. Then, I used command line to learn more about the details of these drives by running commands that lists the disks, list the volumes, and give drive details when selected a particular disk to inspect. I also learned how to check if my disk is running smoothly by running "chkdsk". I particularly looked at allocation unit sizes and if a selected disk was a boot disk.
 
 **Reflection:** This lab was helpful in providing insight that the lecture covered. Being able to actually see drive partitions and their sizes and uses was helpful to my understanding. I think this is information can be helpful to me in the future if I ever have problems with my drives. All the lab instructions and questions were clear and I did not struggle with any part. 
+
+**Definitions:** <br></br>
+file system: in charge of storing and organizing data, files, and directories and determines how data is stored on a drive <br></br>
+physical disk: hardware or a hard disk inside (or attached to) a computer, the primary storage component for a device <br></br>
+volume: aka logical drives, an area of a partition that is assigned a letter that provides structure and organization
+partition: an area of a hard disk that is treated as a separate unit and can be further divided, allows the drive to accept data from operating systems 
