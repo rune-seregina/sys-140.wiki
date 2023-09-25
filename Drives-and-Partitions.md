@@ -43,5 +43,5 @@ Stage 1 is examining basic file system structure. Stage 2 is examining file name
 **Definitions:** <br></br>
 file system: in charge of storing and organizing data, files, and directories and determines how data is stored on a drive <br></br>
 physical disk: hardware or a hard disk inside (or attached to) a computer, the primary storage component for a device <br></br>
-volume: aka logical drives, an area of a partition that is assigned a letter that provides structure and organization
-partition: an area of a hard disk that is treated as a separate unit and can be further divided, allows the drive to accept data from operating systems 
+volume: aka logical drives, an area of a partition that is assigned a letter that provides structure and organization <br></br>
+partition: an area of a hard disk that is treated as a separate unit and can be further divided, allows the drive to accept data from operating systems <br></br> 
