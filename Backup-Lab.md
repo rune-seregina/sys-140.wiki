@@ -20,4 +20,14 @@
 #### g) QUESTION: What happened to your new file? 
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/bcadfbfe-addb-49a7-af41-e570fede188b) <br></br>
 The new file disappeared. The file was only stored on one disk and when the disk was set offline, the directory to the file no longer existed and the file was unreachable until the disk was put back online.
-#### j)    QUESTION: What happened to your new folder? Explain why. _______________
+#### j)    QUESTION: What happened to your new folder? Explain why. 
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/bdf67381-d406-454a-86e5-a925149e37e6) <br></br>
+Once the disk was put back online, the file was able to be accessed again! The directory to the file was recognized by the computer once the disk was back online so the files within the disk were able to be opened.
+
+### 9)
+#### b)    QUESTION: What is the Total volume size? 
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/d0db931f-d6a1-4f33-b57b-cfc17ee3687c) <br></br>
+The total volume size of the disk is 1.16 GB.
+#### c)    QUESTION: What is the Max available space? 
+#### d)    QUESTION: Explain why is this the case? _______________
+#### e)    Snip Disk Management, including all disks
