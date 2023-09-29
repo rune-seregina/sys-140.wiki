@@ -25,9 +25,31 @@ The new file disappeared. The file was only stored on one disk and when the disk
 Once the disk was put back online, the file was able to be accessed again! The directory to the file was recognized by the computer once the disk was back online so the files within the disk were able to be opened.
 
 ### 9)
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/d0db931f-d6a1-4f33-b57b-cfc17ee3687c) 
 #### b)    QUESTION: What is the Total volume size? 
-![image](https://github.com/rune-seregina/sys-140/assets/143445394/d0db931f-d6a1-4f33-b57b-cfc17ee3687c) <br></br>
 The total volume size of the disk is 1.16 GB.
 #### c)    QUESTION: What is the Max available space? 
-#### d)    QUESTION: Explain why is this the case? _______________
+The max available space on the drive is 1.16 GB which matches the volume size of the partition.
+#### d)    QUESTION: Explain why is this the case?
+The size of the partition matches the total space on the drive because it is the only partition on the drive, taking up the entire space. There also happens to be no data on the drive taking up space in the partition, so it's full capacity is still available to be utilized. 
 #### e)    Snip Disk Management, including all disks
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/e61a8644-6260-4969-a72d-f3005847bb40)
+
+### 10)
+#### a)    In File Explorer, go to your new drive and create a new file called “Mirrored File”
+#### b)    Snip the new file in the new drive.
+![unnamed](https://github.com/rune-seregina/sys-140/assets/143445394/3b1eb18d-c5ce-444e-9031-075c5a55f9b9)
+
+### 11)
+#### a)    Remove mirror from disk 2
+#### c)    QUESTION: What happened to your new file? Explain why. 
+The file was still in the drive even after the mirror was removed. This is because mirroring drives make two copies of files within the drive, so that even if the data is lost on one of the drives it is still there on the other drive. 
+#### d)    Snip Disk Management, including all disks.
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/26d5612d-770f-4568-825b-c869e6be70b3)
+ 
+### 12)    Backing up
+#### i)    Snip the “Saving State” with a progress bar.
+#### ii)    QUESTION: What does this really mean? Why should you truly wait until it is complete?
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/c4c4176e-e56d-4e83-b857-851a5682bd1d)
+
+
