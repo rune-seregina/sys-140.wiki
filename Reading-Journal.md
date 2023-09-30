@@ -114,3 +114,31 @@ _liquid cooling: creates a circuit of liquid where the heat is transferred and r
 
 ### **Figures**  <br></br>
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/3d3c6592-cc59-44fa-a0d9-7e3959c930d8)
+
+***
+***
+# **Computer Design and Troubleshooting** <br></br>
+
+### **Definitions:** <br></br>
+**intermittent device failure-** sporadic or irregular problems occurring with a faulty device (one of the hardest things to troubleshoot)
+***
+
+### **Bullet-notes:**<br></br>
+* Different computer uses need different components, ex:
+* 1) a graphic design computer would need: power processor(s), maximum RAM, large/dual displays, large capacity drives, quality mouse/input device
+* 2) a gaming computer would need: power processor(s), high-end video cards, high-end speakers, high-end cooling, large RAM, large/dual display, quality mouse, quality headphones
+* 3) virtualization workstation: maximum CPU cores, maximum RAM, multiple fast/large capacity hard drives, possible NAS
+* Within motherboards, the following should be considered: motherboard form factor, chipset, CPU size, RAM, number of I/O ports, BIOS
+* Within power supply, the following should be considered: power for video cards, form factor, total wattage, quietness, surge protection, cable management, outside design, cover removal
+* Within substorage, the following should be considered: internal connectivity, internal power, storage technology and speed
+* Within mobility design, the following should be considered: video, touchscreen, integrated microphone and camera, flash media
+* Troubleshooting steps:
+* 1) identify the problem
+* 2) establish a theory of probable cause
+* 3) test the theory to determine the cause
+* 4) establish a plan of action to resolve the problem/implement the solution
+* 5) verify full system functionality/implement preventative measures
+* 6) document actions. findings, outcomes
+
+### **Figures**  <br></br>
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/26d147e6-013c-44fe-a28a-b3bba00c2c7d)
