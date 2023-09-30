@@ -79,11 +79,17 @@ The drives were created after the snapshot was taken, so when the snapshot was r
 
 **Questions:**
 1) What is the largest capacity single hard drive you can find for sale on the internet(newegg.com or amazon.com are good options)? What is the capacity? How much does it cost? <br></br>
+The largest capacity single hard drive I could find on sale on Amazon was a 20 TB external hard drive for $350.
 
-What is the largest capacity single SSD you can find for sale on the internet(newegg.com or amazon.com are good options)? What is the capacity? How much does it cost? <br></br>
-Find and compare 2 hard drives of the same capacity from the website newegg.com that have a significant price difference.  What may be the reason for this, include one specification to back up your thoughts. <br></br>
+2) What is the largest capacity single SSD you can find for sale on the internet(newegg.com or amazon.com are good options)? What is the capacity? How much does it cost? <br></br>
+The largest capacity single SSD I could find on sale on Amazon was an 18 TB SATA drive for $170.
 
-Compare an SSD to a Hard Drive. Do a feature-to-feature comparison for at least 2 features other than size. <br></br>
-Briefly describe the difference between SAN and NAS. Storage Area Network vs. Network-attached storage. <br></br>
- 
+3) Find and compare 2 hard drives of the same capacity from the website newegg.com that have a significant price difference.  What may be the reason for this, include one specification to back up your thoughts. <br></br>
+The WD Purple Pro 10 TB hard drive is $250. However the WD Red Plus 10 TB hard drive is $190. The red line is designed for home offices, while the purple line is designed for video systems and analytic servers so the WD purple drive is designed to withstand high qualities of continuous writing, and this specialized design could explain the price difference. Furthermore, the general difference between WD pro and plus drives is that pro drives have impact protection and a 7200 RPM rotation speed, where the plus drives do not have impact protection and have a 5400 RPM rotation speed. 
+
+4) Compare an SSD to a Hard Drive. Do a feature-to-feature comparison for at least 2 features other than size. <br></br>
+The SAMSUNG SSD T7 and the Seagate 2 TB external hard drive have similar prices, but different features. The SSD has a 1 TB capacity, a 1,050 MB/s speed, and weighs 58g. The HDD has a 5 TB capacity, a 120 MB/s speed, and weighs 190.5g.
+
+5) Briefly describe the difference between SAN and NAS. Storage Area Network vs. Network-attached storage. <br></br>
+NAS is a single storage device that stores data over (Wi-Fi or) ethernet. SAN involves a network of multiple devices that uses Fibre Channel connectivity. SANs are meant to connect data stored in blocks from devices to servers (associated with structured data). NAS is a centralized file server that allows multiple users to share data (associated with unstructured data).
 
