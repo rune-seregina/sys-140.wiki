@@ -48,8 +48,42 @@ The file was still in the drive even after the mirror was removed. This is becau
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/26d5612d-770f-4568-825b-c869e6be70b3)
  
 ### 12)    Backing up
-#### i)    Snip the “Saving State” with a progress bar.
-#### ii)    QUESTION: What does this really mean? Why should you truly wait until it is complete?
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/685cf019-a261-4072-b17d-e9ab7b9e2150)
+#### e)
+##### i)    Snip the “Saving State” with a progress bar.
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/c4c4176e-e56d-4e83-b857-851a5682bd1d)
+##### ii)    QUESTION: What does this really mean? Why should you truly wait until it is complete?
+The computer is making a copy of the VM- including all disks, files, apps, etc. Waiting until this "backup" is complete ensures that nothing is lost when trying to revert to that save state.
+#### h)    Snip the overview data after your back up is complete.
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/abc3b888-f130-4911-a639-dea396c1f41b)
+(note: I could not find the snapshot I took of the overview data, but I took this snapshot stating the last backup time of the files.)
+#### k)    Snip the backed up file under File History’s restore window.
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/16a600ab-447f-4e05-a63d-7ff0b96e02d6)
+#### l)    Validate the backed up file actually was restored. 
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/bd98dc14-b9d4-4655-8b95-0d6c8517deb5)
 
+### 13)    Now, from the beginning …
+#### b)    Snip the Snapshot Manager & your snapshots.
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/a9c7c38c-8e0a-470e-8757-96c46ff09db6)
+#### c)    Select your mid save point snapshot, and then Go To and Restore it.
+#### e)    QUESTION: Was your file there? Explain why, or why not. 
+My picture was not there. This is because this snapshot was taken before the image file was put onto the drive. Since the VM just loaded all the files it had during the pre-picture save state, the picture was not there.
+#### f)    Now let’s select your StartPoint Snapshot, and restore it.
+#### g)    QUESTION: What just happened? Are your new hard drives you created there? Explain why, or why not.
+The drives were created after the snapshot was taken, so when the snapshot was restored, the drives were no longer there, along with any files inside of them. The snapshot saved the drives of the system as they were, and the new drives did not exist in that version.
+
+# Lab Journal
+**Summary:** In this lab, I created new drives and partitions within my Windows 10 VM to explore different types of RAID and backing up files. Specifically, I created a striped partition and mirrored partition to contrast the availability of the files within them one one disk drive was unavailable. Then, I used a hack to make Windows file history available, and tested it by deleting an image file and then restoring the to it's original location. Throughout the lab, I took snapshot of my VM in different states and observed what happened when these states were restored (what was there? what wasn't?). 
+
+**Reflection:** I found this lab more difficult than ones in the past. Some instructions were unclear (such as the final "backup" instructions, 12 e-g), but with clarity from the professor I was able to complete the lab clearly and in a timely fashion. I found the lab engaging and informative, and would like to see more labs like this in the future. 
+
+**Questions:**
+1) What is the largest capacity single hard drive you can find for sale on the internet(newegg.com or amazon.com are good options)? What is the capacity? How much does it cost? <br></br>
+
+What is the largest capacity single SSD you can find for sale on the internet(newegg.com or amazon.com are good options)? What is the capacity? How much does it cost? <br></br>
+Find and compare 2 hard drives of the same capacity from the website newegg.com that have a significant price difference.  What may be the reason for this, include one specification to back up your thoughts. <br></br>
+
+Compare an SSD to a Hard Drive. Do a feature-to-feature comparison for at least 2 features other than size. <br></br>
+Briefly describe the difference between SAN and NAS. Storage Area Network vs. Network-attached storage. <br></br>
+ 
 
