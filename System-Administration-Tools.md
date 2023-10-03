@@ -26,6 +26,7 @@ Junction
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/34dc22d6-0416-4890-9c32-2cf0d1903efd)
 
 #### How might this tool be useful?
+Junctions are a way to point one directory to another directory. They are used for path redirection, such as pointing to nonexistent paths on a drives.
 
 ### 5) Tool 1:
 #### What is the tool? 
@@ -40,3 +41,4 @@ VMMap
 ![image (3)](https://github.com/rune-seregina/sys-140/assets/143445394/84f90c29-aa85-4e2c-b988-499da8abe3b8)
 
 #### How might this tool be useful?
+VMMap is used to analyzes processes within virtual memory and to resolve virtual memory usage issues, such as determining the cause of virtual memory fragmentation. It provides specifics and details about where allocated memory is utilized.
