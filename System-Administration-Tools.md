@@ -42,3 +42,18 @@ VMMap
 
 #### How might this tool be useful?
 VMMap is used to analyzes processes within virtual memory and to resolve virtual memory usage issues, such as determining the cause of virtual memory fragmentation. It provides specifics and details about where allocated memory is utilized.
+
+# Lab Journal
+**Summary:** In this lab, I explored some of the tools within Window's System Internals. I learned that many commands have "switches" that run specific commands or change how the command is run. I tried running the commands psinfo and plist to see the type data they displayed. I also ran the disk usage command. Then, I was tasked with researching how to run a command that would convert hexadecimal to decimal. My last task involved researching two other tools within the program and demonstrate how they run and how they might be useful.
+
+**Reflection:** I liked that this lab had multiple things for me to figure out on my own because I feel like I learn and retain information better if there is a difficulty or learning curve associated with it that I must overcome. All the tasks given were easy to figure out but felt rewarding to solve, same with the independent research. System internals feels like it may be a useful to to understand in the future, so I appreciated the introduction to it's features. 
+
+**Tools Used:** <br></br>
+psinfo: gathers information about the local system (uptime, kernel version, etc)  <br></br>
+pslist: displays statistics and details about processes that start with "exp"  <br></br>
+disk usage: displays disk space usage for directories and subdirectories 
+hex2dec: calculates from hexadecimal to decimal or viceversa
+junction: sets one directory as an alias to another directory
+vmmap: displays graphical representations of virtual and physical memory analysis utility
+
+
