@@ -51,9 +51,9 @@ VMMap is used to analyzes processes within virtual memory and to resolve virtual
 **Tools Used:** <br></br>
 psinfo: gathers information about the local system (uptime, kernel version, etc)  <br></br>
 pslist: displays statistics and details about processes that start with "exp"  <br></br>
-disk usage: displays disk space usage for directories and subdirectories 
-hex2dec: calculates from hexadecimal to decimal or viceversa
-junction: sets one directory as an alias to another directory
+disk usage: displays disk space usage for directories and subdirectories <br></br>
+hex2dec: calculates from hexadecimal to decimal or viceversa<br></br>
+junction: sets one directory as an alias to another directory<br></br>
 vmmap: displays graphical representations of virtual and physical memory analysis utility
 
 
