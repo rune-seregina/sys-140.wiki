@@ -142,3 +142,12 @@ _liquid cooling: creates a circuit of liquid where the heat is transferred and r
 
 ### **Figures**  <br></br>
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/26d147e6-013c-44fe-a28a-b3bba00c2c7d)
+
+***
+***
+# **Computer Design and Troubleshooting** <br></br>
+**network-** two or more devices that are able to communicate with each other and share resources
+**PAN (personal area network)-** personal devices that communicate in close proximity
+### **Definitions:** <br></br>
+
+### **Bullet-notes:**<br></br>
