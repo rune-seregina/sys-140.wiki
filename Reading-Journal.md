@@ -157,12 +157,17 @@ _liquid cooling: creates a circuit of liquid where the heat is transferred and r
 **server-based network-** a type of LAN in which users log into a server from a workstation (controlling computer) that authorizes the user and allows them access to the correct resources <br></br>
 **domain-** a Windows server-based network (logins, file storage) <br></br>
 **workgroup/homegroup/home network-** windows computers in a peer-to-peer network; no centralized server or authentication, smaller number of devices <br></br>
-**ethernet-** a type of LAN in which each network device connects to a central device
-**fiber-optic media-**
+**ethernet-** a type of LAN in which each network device connects to a central device <br></br>
+**fiber-optic media-** networking cable that carries data via light pulses, handles most amount of data with least data loss <br></br>
+
 
 ### **Bullet-notes:**<br></br>
 * hub vs switch: hubs broadcast data to all ports, switches keep a table of addresses and only sends data out to the specified port, avoids collisions
 * copper cables (UTP, STP, coaxial) cables are usually used when cabling ethernet 
+* the TCP/IP (transmission control protocol/internet protocol) protocol suite is the most widely used network protocol in networks, required for accessing the internet
+* MAC address vs IP address: MAC is unique for every computer on the network, on the chip (layer 2). IP is a more organized way of addressing a computer (layer 3). IPv4 for LAns and IPv6 for corporate or service providers  
+* legacy system is the term for a computer or part of a computer that is outdated and needs to be replaced or updated
 
 ### **Figures**  <br></br>
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/5a3ad91c-060c-4fc4-a746-a414bd8d1fad)
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/4bfee593-847f-4a43-923b-27e9c8ebb369)
