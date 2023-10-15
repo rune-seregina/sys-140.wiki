@@ -145,9 +145,24 @@ _liquid cooling: creates a circuit of liquid where the heat is transferred and r
 
 ***
 ***
-# **Computer Design and Troubleshooting** <br></br>
-**network-** two or more devices that are able to communicate with each other and share resources
-**PAN (personal area network)-** personal devices that communicate in close proximity
+# **Networking** <br></br>
 ### **Definitions:** <br></br>
+**network-** two or more devices that are able to communicate with each other and share resources  <br></br>
+**PAN (personal area network)-** network of personal devices that communicate in close proximity  <br></br>
+**LAN (local area network)-** network of devices in a single area (eg. room, home, building), commonly ethernet  <br></br>
+**MAN (metropolitan area network)-** connectivity within a city (eg. multiple connected college campuses within a city), wireless or fiber-optic cables <br></br>
+**WAN (wide area network)-** network of LANs on a larger scale (eg. two remote locations that have a connectivity as part of a company network)<br></br>
+**WLAN (wireless LAN)-** a wireless network with an access point connected to some wireless devices. can be short range (eg. bluetooth) or wider coverage <br></br>
+**WWAN (wireles WAN)-** wireless connectivity for a large geographic area <br></br>
+**server-based network-** a type of LAN in which users log into a server from a workstation (controlling computer) that authorizes the user and allows them access to the correct resources <br></br>
+**domain-** a Windows server-based network (logins, file storage) <br></br>
+**workgroup/homegroup/home network-** windows computers in a peer-to-peer network; no centralized server or authentication, smaller number of devices <br></br>
+**ethernet-** a type of LAN in which each network device connects to a central device
+**fiber-optic media-**
 
 ### **Bullet-notes:**<br></br>
+* hub vs switch: hubs broadcast data to all ports, switches keep a table of addresses and only sends data out to the specified port, avoids collisions
+* copper cables (UTP, STP, coaxial) cables are usually used when cabling ethernet 
+
+### **Figures**  <br></br>
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/5a3ad91c-060c-4fc4-a746-a414bd8d1fad)
