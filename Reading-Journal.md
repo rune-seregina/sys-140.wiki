@@ -159,7 +159,7 @@ _liquid cooling: creates a circuit of liquid where the heat is transferred and r
 **workgroup/homegroup/home network-** windows computers in a peer-to-peer network; no centralized server or authentication, smaller number of devices <br></br>
 **ethernet-** a type of LAN in which each network device connects to a central device <br></br>
 **fiber-optic media-** networking cable that carries data via light pulses, handles most amount of data with least data loss <br></br>
-
+**(default) gateway-** IP address assigned to a network that a packet gets sent to if it is addressed to a remote network
 
 ### **Bullet-notes:**<br></br>
 * hub vs switch: hubs broadcast data to all ports, switches keep a table of addresses and only sends data out to the specified port, avoids collisions
