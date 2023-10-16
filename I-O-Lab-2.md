@@ -13,4 +13,5 @@
 ![latency](https://github.com/rune-seregina/sys-140/assets/143445394/d8fd469f-c3e8-4fb3-8e98-9c44f2f12511)
 
 # Lab Journal
-In this journal, explain how each test might help troubleshoot system performance.
+### In this journal, explain how each test might help troubleshoot system performance.
+Iotop test: 
