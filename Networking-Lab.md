@@ -46,6 +46,10 @@ TIME_WAIT
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/c61f9a59-9592-45cf-af4a-54f211182b2a)
 
 ### Deliverable-13: Answer the question: Your IPv4 Address is your VMs own IP address. Ping this IP address (the one you just found in the ipconfig /all) and examine the output. What about the output of this ping command tells you that you might be pinging yourself?
-![image](https://github.com/rune-seregina/sys-140/assets/143445394/0b8832fc-e747-4c56-aede-19be52db4186)
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/0b8832fc-e747-4c56-aede-19be52db4186) <br></br>
 My receiving address is the same as the responding address, meaning I am pinging myself.
 
+# Lab Journal
+**Summary:** In this lab, I explored concepts related to networking and IP addresses in order to introduce myself to the tools related to networking within Windows. This involved using commands such as "ping", "nslookup", and "tracrt" to learn the basic ways that computers communicate using hostnames, IP addresses, and transporting data through different networks. Then, I ran the "hostname" and "netstat" commands to observe the information I can gather about my host machine and TCP connections to my host machine, even including flags to sort the netstat command to view valuable information. Finally, I established a connection between my Ubuntu VM and my Windows 10 VM to explore how two computers communicate even on the same IP address. 
+
+**Reflection:** I found this lab helpful in understanding the tools within Windows for networking and TCP ports. It was interactive and easy understand. One problem I faces was when I was attempting to access the webpage of my Ubuntu VM's IP address within my Windows 10 VM, as the instruction did not specify to check that the two VMs were on the same network adaptor, so the webpage would not load until this was fixed. It would also be nice to have a reminder within the labs to open command prompt as administrator because I noticed that I will forget sometimes if it is not directly stated, but I will keep it in mind in the future. 
