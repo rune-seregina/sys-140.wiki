@@ -171,3 +171,24 @@ _liquid cooling: creates a circuit of liquid where the heat is transferred and r
 ### **Figures**  <br></br>
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/5a3ad91c-060c-4fc4-a746-a414bd8d1fad)
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/4bfee593-847f-4a43-923b-27e9c8ebb369)
+
+***
+***
+# **Scripting/Command Prompt Basics** <br></br>
+### **Definitions:** <br></br>
+**cd-** change directory, followed by directory
+**dir-** lists all files and subdirectories within current location
+**/?-** lists available switches for a command
+**md-** make directory, followed by directory name (within current directory) OR followed by full path+new directory
+**rd-** remove directory, followed by name if within the correct directory OR full path of directory to be removed (must be empty)
+**del-** delete file (not directory), followed by file name if within the correct directory OR full path of directory to be removed
+**type-** displays the contents of a .txt or .bat file
+**copy-** creates a duplicate of a file (copy source target)
+**xcopy-** copies and backs up a file or directory
+**robocopy-** copies a directory, all its contents, all its subdirectories, all its attributes
+
+### **Bullet-notes:**<br></br>
+* The starting point for all directories is the root directory
+* files are kept in directories (folders) or in the root directory
+* two files with the same name cannot exist under the same directory
+
