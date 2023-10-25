@@ -176,16 +176,25 @@ _liquid cooling: creates a circuit of liquid where the heat is transferred and r
 ***
 # **Scripting/Command Prompt Basics** <br></br>
 ### **Definitions:** <br></br>
-**cd-** change directory, followed by directory
-**dir-** lists all files and subdirectories within current location
-**/?-** lists available switches for a command
-**md-** make directory, followed by directory name (within current directory) OR followed by full path+new directory
-**rd-** remove directory, followed by name if within the correct directory OR full path of directory to be removed (must be empty)
-**del-** delete file (not directory), followed by file name if within the correct directory OR full path of directory to be removed
-**type-** displays the contents of a .txt or .bat file
-**copy-** creates a duplicate of a file (copy source target)
-**xcopy-** copies and backs up a file or directory
-**robocopy-** copies a directory, all its contents, all its subdirectories, all its attributes
+**cd-** change directory, followed by directory 
+**dir-** lists all files and subdirectories within current location<br></br>
+**/?-** lists available switches for a command<br></br>
+**md-** make directory, followed by directory name (within current directory) OR followed by full path+new directory<br></br>
+**rd-** remove directory, followed by name if within the correct directory OR full path of directory to be removed (must be empty)<br></br>
+**del-** delete file (not directory), followed by file name if within the correct directory OR full path of directory to be removed<br></br>
+**type-** displays the contents of a .txt or .bat file<br></br>
+**copy-** creates a duplicate of a file (copy source target)<br></br>
+**xcopy-** copies and backs up a file or directory<br></br>
+**robocopy-** copies a directory, all its contents, all its subdirectories, all its attributes<br></br>
+**attrib-** sets, removes, or shows an attribute to a file or directory (read-only, archive, system, hidden)<br></br>
+**bootrec-** used from system recovery to repair and recover from hard drive problems<br></br>
+**chkdsk-** "check disk", checks disk for a variety of errors<br></br>
+**cls-* "clears", clears ths screen<br></br>
+**diskpart-** "disk partitions", manage disk partitions<br></br>
+**ipconfig-** "IP configuration", shows all information related to network adaptor<br></br>
+**nbstat-** displays relevant statistics about TCP/IP connections<br></br>
+**nslookup-** dresolves a DNS query and is used to troubleshoot DNS issues<br></br>
+**ping-** tests connectivity to a remote device
 
 ### **Bullet-notes:**<br></br>
 * The starting point for all directories is the root directory
