@@ -20,3 +20,11 @@ backbone devices: the most stressed, many algorithms
 
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/4a4d0eb4-3679-4a3f-9e6f-74a56924c38b)
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/064e1a18-acbb-4cf7-a183-2e5d46117dd9)
+
+# 10/26/23
+## DNS
+* DNS database: general-purpose, distributed, hierarchical, replicated database 
+![image](https://github.com/rune-seregina/sys-140/assets/143445394/5955dc62-ca39-46d0-9680-f7192d145b51) <br></br>
+* static IP address: assigned by admin or provider (based upon hardware, physical port or MAC address). usually servers or special hardware
+* dynamic IP address: constantly changes every time we connect to prevent conflicts/problems
+* DHCP: dynamic host configuration protocol, in charge of assigning dynamic IP addresses. gives IP addresses per "lease time" that must be renewed
