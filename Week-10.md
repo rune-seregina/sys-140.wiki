@@ -11,3 +11,4 @@
 * $ = variable, none = run!
 * write-host is equivalent to echo
 * cmdlets - verb-noun naming standard
+* ex. Get-Eventlog lists entries for many categories: application, hardware, security, system, powershell (Same as windows event viewer!)
