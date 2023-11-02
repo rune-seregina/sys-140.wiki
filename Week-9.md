@@ -28,3 +28,10 @@ backbone devices: the most stressed, many algorithms
 * static IP address: assigned by admin or provider (based upon hardware, physical port or MAC address). usually servers or special hardware
 * dynamic IP address: constantly changes every time we connect to prevent conflicts/problems
 * DHCP: dynamic host configuration protocol, in charge of assigning dynamic IP addresses. gives IP addresses per "lease time" that must be renewed
+
+# 11/2/2023
+* Application layer: requesting a webpage (http, http request) followed by:
+* Transport layer: TCP connection on transport layer
+* Network layer: IP protocol (synchronization request)
+* Data Link layer: (ethernet, MAC address)
+* SYN (synchronization) ACK (acknowledgment) --> 3 way handshake (client, server, second side)
