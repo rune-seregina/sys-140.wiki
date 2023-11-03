@@ -11,6 +11,6 @@
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/28274c73-6693-41d6-bc51-cb561988eb99)
 
 # Lab Journal
-**Summary:**
+**Summary:** In this scripting lab, we learned more about scripting through bash scripting. This included a script that printed a text with a custom variable "name", a downloaded script from GitHub, a script to see if a file exists within a certain directory or not with custom messages, and a translation script from English to pig Latin. This was to see the possibilities of bash scripting and become familiar with what Python scrips can look like.
 
-**Reflection:**
+**Reflection:** I don't think this lab was very insightful or memorable for learning scripting. It was a very basic overview and it was interesting to get some examples of scripting but didn't provide any useful tools or techniques that I will remember later. All the instructions were easy to follow and complete.
