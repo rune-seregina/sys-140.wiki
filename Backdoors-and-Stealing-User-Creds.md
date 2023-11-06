@@ -2,7 +2,7 @@
 ![image](https://github.com/rune-seregina/sys-140/assets/143445394/ba6c809c-043f-4193-8a7d-f918d12a5051)
 
 ### Deliverable-2 Answer the question: What is the hash algorithm used for your user’s password?
-$y$ is the algorithm id for the hash algorithm, which is the id for _**yescrypt**_
+y is the algorithm id for the hash algorithm, which is the id for _**yescrypt**_
 
 ### Deliverable-3 2 screenshots:
 #### a) Your name and last name typed from Kali VM
