@@ -35,4 +35,6 @@ The name of the file with the extension .mp3 is "Scientific control.mp3"
 There are four image files in the disk that might still be obtained by a forensic tool.
 
 # Lab Journal
+**Summary:** In this lab I used a few different tools for forensic analysis, namely fsstat, fls, and fcat which are tools from The Sleuth Kit & Autopsy. Fsstat displays general information about a file system. Fls lists the files and directories within a file system, including deleted files. Fcat can output the contents of a file based on the type of file. These three tools play a part within the bigger concept of forensic investigations. The tools used in this lab can be thought to fit into the "searching" phase of a forensic investigation because we were searching for specific file types and contents. 
 
+**Reflection:**
