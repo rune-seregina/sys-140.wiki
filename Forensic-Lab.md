@@ -1,0 +1,38 @@
+### Deliverable-1: Take screenshot of the portion that shows “File System Type” and “Volume Serial Number”.
+![unnamed](https://github.com/rune-seregina/sys-140/assets/143445394/5856a065-ff8a-4ec1-8bbc-17e1d666bcc1)
+
+### Deliverable-2: Answer the questions:
+![unnamed](https://github.com/rune-seregina/sys-140/assets/143445394/10bcf36f-9993-45e8-b6fa-b1ff36b9aee8)
+#### a) How many files do you see with the extension “.JPG”
+There are two files with the extension .JPG
+#### b) What is the name of the file with the extension “.mp3”
+The name of the file with the extension .mp3 is "Scientific control.mp3"
+
+### Deliverable-3: Screenshot of displaying only deleted files with fls on 1bitoff.dd image
+![unnamed](https://github.com/rune-seregina/sys-140/assets/143445394/285ef852-fd6d-40b1-bd58-5e85ebbb2eb4)
+* note that the -d flag would also display all of the deleted files using the command fls
+
+### Deliverable-4: Screenshot of displaying only directories with fls on 1bitoff.dd image
+![unnamed](https://github.com/rune-seregina/sys-140/assets/143445394/0477bc85-33d8-4604-b80b-63f56fd3359f)
+
+### Deliverable-5: Screenshot of displaying Export_me.JPG on your Kali VM. (Double click on the exported file)
+![unnamed](https://github.com/rune-seregina/sys-140/assets/143445394/2ec9568e-1a01-4779-89ee-20cc2bc03bd1) <br></br>
+![unnamed](https://github.com/rune-seregina/sys-140/assets/143445394/8dc9b554-7b59-4a64-a38c-64ab5e541dc3)
+
+### Deliverable-6: Screenshot displaying the md5sum value of the other .JPG file.
+![unnamed](https://github.com/rune-seregina/sys-140/assets/143445394/fa213c9a-df70-4f22-99e0-be2fdb940cfd) <br></br>
+![unnamed](https://github.com/rune-seregina/sys-140/assets/143445394/65558d45-23fd-476b-8deb-a6082fb9d1e5)
+
+### Deliverable-7: Screenshot of playing the file with MPG file.
+![unnamed](https://github.com/rune-seregina/sys-140/assets/143445394/194ffa43-30ec-4d92-bcd8-336573e33f49)
+
+### Deliverable-8: Screenshot of the portion of the results from the fcat that displays the real type of the Scientific control.mp3 file.
+![fcat1](https://github.com/rune-seregina/sys-140/assets/143445394/66770e51-79e9-41d3-b8c1-4bbb4955af61) <br></br>
+![fcat2](https://github.com/rune-seregina/sys-140/assets/143445394/b7073b1c-4864-44a2-912d-27bedc2e167a)
+
+### Deliverable-9: Answer the question: How many image files in this disk *might* still be obtained (recovered) by a forensic tool?
+![unnamed](https://github.com/rune-seregina/sys-140/assets/143445394/b819d6cc-abda-44eb-be4b-2d83dae14417) <br></br>
+There are four image files in the disk that might still be obtained by a forensic tool.
+
+# Lab Journal
+
