@@ -13,7 +13,7 @@
 ### Deliverable-4: Complete the script below, figuring out the part blocked by red. Run the script which is displaying the apache access logs that do not contain 200. Take a screenshot that shows both your script and the result.
 ![unnamed](https://github.com/rune-seregina/sys-140/assets/143445394/7a12b10c-5f2f-4bec-95e6-aa974ff44672)
 
-### Deliverable-4: Answer the following questions:
+### Deliverable-5: Answer the following questions:
 * What is HTTP 404: This error occurs when HTTP cannot return the page that is trying to be accessed, most likely because it does not exist (deleted, moved, etc). 
 * What is HTTP 200: This is a success code that indicates that HTTP has successfully retrieved the page that the client requested to accessed.
 * What is HTTP 302: This error occurs when HTTP cannot access a resource because it has been temporarily moved to a different location and will sometimes redirect users to another URL.
